@@ -3723,7 +3723,7 @@
   },
   {
    "ticker": "IG6",
-   "name": "INTERNATIONAL GRAPHITE LIMITED"
+   "name": "IG6 ADVANCED MATERIALS LIMITED"
   },
   {
    "ticker": "IGL",
@@ -5416,6 +5416,10 @@
   {
    "ticker": "ORP",
    "name": "ORPHEUS URANIUM LIMITED"
+  },
+  {
+   "ticker": "ORT",
+   "name": "ORTUS MINERALS LTD"
   },
   {
    "ticker": "OSL",
@@ -7874,7 +7878,7 @@
    "name": "ZOONO GROUP LIMITED"
   }
  ],
- "count": 1968,
+ "count": 1969,
  "source": "asx directory",
  "updated": "2026-11-28"
 }
