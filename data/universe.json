@@ -2922,6 +2922,10 @@
    "name": "FREEHILL MINING LIMITED."
   },
   {
+   "ticker": "FHSN",
+   "name": "FREEHILL MINING LIMITED."
+  },
+  {
    "ticker": "FID",
    "name": "FIDUCIAN GROUP LIMITED"
   },
@@ -3567,6 +3571,10 @@
   },
   {
    "ticker": "HPC",
+   "name": "THE HYDRATION PHARMACEUTICALS COMPANY LIMITED"
+  },
+  {
+   "ticker": "HPCN",
    "name": "THE HYDRATION PHARMACEUTICALS COMPANY LIMITED"
   },
   {
@@ -7876,9 +7884,13 @@
   {
    "ticker": "ZNO",
    "name": "ZOONO GROUP LIMITED"
+  },
+  {
+   "ticker": "ZNON",
+   "name": "ZOONO GROUP LIMITED"
   }
  ],
- "count": 1969,
+ "count": 1972,
  "source": "asx directory",
- "updated": "2026-11-29"
+ "updated": "2026-11-30"
 }
