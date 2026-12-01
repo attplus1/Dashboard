@@ -382,6 +382,10 @@
    "name": "ARBITR GROUP LIMITED"
   },
   {
+   "ticker": "AGTN",
+   "name": "ARBITR GROUP LIMITED"
+  },
+  {
    "ticker": "AGY",
    "name": "ARGOSY MINERALS LIMITED"
   },
@@ -1212,6 +1216,10 @@
   {
    "ticker": "BHD",
    "name": "BENJAMIN HORNIGOLD LIMITED"
+  },
+  {
+   "ticker": "BHI",
+   "name": "BLUE HORIZON INTEL LTD"
   },
   {
    "ticker": "BHL",
@@ -4770,6 +4778,10 @@
    "name": "MACALLUM NEW ENERGY LIMITED"
   },
   {
+   "ticker": "MNO",
+   "name": "MANGO METALS LIMITED"
+  },
+  {
    "ticker": "MNV",
    "name": "MONVIA LIMITED"
   },
@@ -5371,7 +5383,7 @@
   },
   {
    "ticker": "OMH",
-   "name": "OM HOLDINGS LIMITED"
+   "name": "OM MATERIALS HOLDINGS LIMITED"
   },
   {
    "ticker": "OML",
@@ -6108,6 +6120,10 @@
   {
    "ticker": "RGN",
    "name": "REGION GROUP"
+  },
+  {
+   "ticker": "RGS",
+   "name": "RAMSAY GENERALE DE SANTE SA"
   },
   {
    "ticker": "RGT",
@@ -7890,7 +7906,7 @@
    "name": "ZOONO GROUP LIMITED"
   }
  ],
- "count": 1972,
+ "count": 1976,
  "source": "asx directory",
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }
