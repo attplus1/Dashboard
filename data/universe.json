@@ -1030,6 +1030,10 @@
    "name": "AXEL REE LIMITED"
   },
   {
+   "ticker": "AXM",
+   "name": "ALTRICA ADVANCED MATERIALS LIMITED"
+  },
+  {
    "ticker": "AXN",
    "name": "ALLIANCE NICKEL LIMITED"
   },
@@ -1546,6 +1550,10 @@
    "name": "BIOXYNE LIMITED"
   },
   {
+   "ticker": "BYD",
+   "name": "BEYOND DISCOVERY LIMITED"
+  },
+  {
    "ticker": "C1X",
    "name": "COSMOS EXPLORATION LIMITED"
   },
@@ -1951,6 +1959,10 @@
   },
   {
    "ticker": "CPM",
+   "name": "COOPER METALS LIMITED"
+  },
+  {
+   "ticker": "CPMN",
    "name": "COOPER METALS LIMITED"
   },
   {
@@ -2599,7 +2611,7 @@
   },
   {
    "ticker": "EMD",
-   "name": "EMYRIA LIMITED"
+   "name": "EMPAX GROUP LTD"
   },
   {
    "ticker": "EME",
@@ -3256,6 +3268,10 @@
   {
    "ticker": "GLL",
    "name": "GALILEE ENERGY LIMITED"
+  },
+  {
+   "ticker": "GLM",
+   "name": "GILMORE METALS LIMITED"
   },
   {
    "ticker": "GLN",
@@ -7906,7 +7922,7 @@
    "name": "ZOONO GROUP LIMITED"
   }
  ],
- "count": 1976,
+ "count": 1980,
  "source": "asx directory",
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }
