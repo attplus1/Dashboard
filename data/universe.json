@@ -5546,6 +5546,10 @@
    "name": "PANCONTINENTAL ENERGY NL"
   },
   {
+   "ticker": "PCP",
+   "name": "POWERHOUSE CAPITAL PARTNERS LTD"
+  },
+  {
    "ticker": "PCX",
    "name": "PENGANA GLOBAL PRIVATE CREDIT TRUST"
   },
@@ -6470,6 +6474,10 @@
    "name": "SARYTOGAN GRAPHITE LIMITED"
   },
   {
+   "ticker": "SGAN",
+   "name": "SARYTOGAN GRAPHITE LIMITED"
+  },
+  {
    "ticker": "SGC",
    "name": "SINCLAIR GOLD LTD"
   },
@@ -6896,6 +6904,10 @@
   {
    "ticker": "SUN",
    "name": "SUNCORP GROUP LIMITED"
+  },
+  {
+   "ticker": "SVA",
+   "name": "SAVA RESOURCES NL"
   },
   {
    "ticker": "SVG",
@@ -7922,7 +7934,7 @@
    "name": "ZOONO GROUP LIMITED"
   }
  ],
- "count": 1980,
+ "count": 1983,
  "source": "asx directory",
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }
