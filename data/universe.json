@@ -5382,6 +5382,10 @@
    "name": "OPENLEARNING LIMITED"
   },
   {
+   "ticker": "OLLN",
+   "name": "OPENLEARNING LIMITED"
+  },
+  {
    "ticker": "OLY",
    "name": "OLYMPIO METALS LIMITED"
   },
@@ -6447,6 +6451,10 @@
   },
   {
    "ticker": "SET",
+   "name": "SOLARIS AUSTRALIAN EQUITY INCOME PLUS LIMITED"
+  },
+  {
+   "ticker": "SETN",
    "name": "SOLARIS AUSTRALIAN EQUITY INCOME PLUS LIMITED"
   },
   {
@@ -7934,7 +7942,7 @@
    "name": "ZOONO GROUP LIMITED"
   }
  ],
- "count": 1983,
+ "count": 1985,
  "source": "asx directory",
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }
