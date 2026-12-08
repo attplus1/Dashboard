@@ -3590,6 +3590,10 @@
    "name": "HARMONEY CORP LIMITED"
   },
   {
+   "ticker": "HN8",
+   "name": "HORNET MINERALS LTD"
+  },
+  {
    "ticker": "HOR",
    "name": "HORSESHOE METALS LIMITED"
   },
@@ -7287,7 +7291,7 @@
   },
   {
    "ticker": "TTT",
-   "name": "TITOMIC LIMITED"
+   "name": "TITOMIC, INC."
   },
   {
    "ticker": "TTX",
@@ -7942,7 +7946,7 @@
    "name": "ZOONO GROUP LIMITED"
   }
  ],
- "count": 1985,
+ "count": 1986,
  "source": "asx directory",
  "updated": "2026-12-08"
 }
