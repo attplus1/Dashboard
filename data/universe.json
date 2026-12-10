@@ -4774,6 +4774,10 @@
    "name": "MCLAREN MINERALS LIMITED"
   },
   {
+   "ticker": "MMLN",
+   "name": "MCLAREN MINERALS LIMITED"
+  },
+  {
    "ticker": "MMR",
    "name": "MEC RESOURCES LIMITED"
   },
@@ -7946,7 +7950,7 @@
    "name": "ZOONO GROUP LIMITED"
   }
  ],
- "count": 1986,
+ "count": 1987,
  "source": "asx directory",
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }
