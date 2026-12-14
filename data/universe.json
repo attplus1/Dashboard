@@ -2702,6 +2702,10 @@
    "name": "EPX LIMITED"
   },
   {
+   "ticker": "EPXN",
+   "name": "EPX LIMITED"
+  },
+  {
    "ticker": "EPY",
    "name": "EARLYPAY LTD"
   },
@@ -6750,6 +6754,10 @@
    "name": "STRATEGIC ELEMENTS LIMITED"
   },
   {
+   "ticker": "SP2",
+   "name": "STONEPEAK-PLUS INFRA2 TRUST"
+  },
+  {
    "ticker": "SP3",
    "name": "SPECTUR LIMITED"
   },
@@ -7950,7 +7958,7 @@
    "name": "ZOONO GROUP LIMITED"
   }
  ],
- "count": 1987,
+ "count": 1989,
  "source": "asx directory",
- "updated": "2026-12-13"
+ "updated": "2026-12-14"
 }
