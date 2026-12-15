@@ -30,6 +30,10 @@
    "name": "MORELLA CORPORATION LIMITED"
   },
   {
+   "ticker": "1MCN",
+   "name": "MORELLA CORPORATION LIMITED"
+  },
+  {
    "ticker": "1TT",
    "name": "THRIVE TRIBE TECHNOLOGIES LIMITED"
   },
@@ -7958,7 +7962,7 @@
    "name": "ZOONO GROUP LIMITED"
   }
  ],
- "count": 1989,
+ "count": 1990,
  "source": "asx directory",
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }
