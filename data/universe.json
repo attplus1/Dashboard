@@ -1730,6 +1730,10 @@
    "name": "CASTLE MINERALS LIMITED"
   },
   {
+   "ticker": "CDV",
+   "name": "CHARTER HALL DEEP VALUE YIELD REIT"
+  },
+  {
    "ticker": "CEH",
    "name": "COAST ENTERTAINMENT HOLDINGS LIMITED"
   },
@@ -7962,7 +7966,7 @@
    "name": "ZOONO GROUP LIMITED"
   }
  ],
- "count": 1990,
+ "count": 1991,
  "source": "asx directory",
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
