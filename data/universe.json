@@ -910,6 +910,10 @@
    "name": "ACTIVEPORT GROUP LTD"
   },
   {
+   "ticker": "ATW",
+   "name": "ALVEAR TUNGSTEN LIMITED"
+  },
+  {
    "ticker": "ATX",
    "name": "AMPLIA THERAPEUTICS LIMITED"
   },
@@ -7970,7 +7974,7 @@
    "name": "ZOONO GROUP LIMITED"
   }
  ],
- "count": 1992,
+ "count": 1993,
  "source": "asx directory",
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }
