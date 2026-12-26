@@ -1014,6 +1014,10 @@
    "name": "AMERICAN WEST METALS LIMITED"
   },
   {
+   "ticker": "AWG",
+   "name": "AMERICAN WEST GOLD LTD"
+  },
+  {
    "ticker": "AWJ",
    "name": "AURIC MINING LIMITED"
   },
@@ -7974,7 +7978,7 @@
    "name": "ZOONO GROUP LIMITED"
   }
  ],
- "count": 1993,
+ "count": 1994,
  "source": "asx directory",
  "updated": "2026-12-26"
 }
